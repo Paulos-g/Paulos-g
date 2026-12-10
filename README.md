@@ -1,4 +1,4 @@
-## Hi I'm Paulos Girmachew. 👋
+### Hi I'm Paulos Girmachew. 👋
 <p>Creative Developer 🚀 &  Music Lover 🎸 .</p>
 
 ## About me 📖
