@@ -2,10 +2,12 @@
 <p>Creative Developer 🚀 &  Music Lover 🎸 .</p>
 
 ## About me 📖
-A junior FullStack developer also Computer science student who is passionate about Cybersecurity and building web projects.
-- 🔭 Currently working on personal project landing soon.
-- 🌱 I’m currently learning more about pytorch and TensorFlow.
+A Computer Science student and Junior Full-Stack Developer passionate about building impactful web applications, solving real-world problems, and exploring the world of cybersecurity.
 
+- 🔭 Currently building personal projects and strengthening my software development skills.
+- 🌱 Exploring Next.js, AI/ML, and modern web technologies.
+- 🔐 Interested in Cybersecurity, Software Engineering, and emerging technologies.
+- 💡 Always curious, always learning, and passionate about turning ideas into real-world solutions.
 ## 🛠 Skills & Technologies:
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,postgres,mongodb,java)](https://skillicons.dev)
