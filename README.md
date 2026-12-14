@@ -1,5 +1,5 @@
 ### <h1>Hi I'm Paulos Girmachew. 👋</h1>
-<p>Creative Developer 🚀 &  Music Lover 🎸 .</p>
+<h2>Paulos Girmachew | Full-Stack Developer .</h2>
 
 ## About me 📖
 A Computer Science student and Junior Full-Stack Developer passionate about building impactful web applications, solving real-world problems, and exploring the world of cybersecurity.
