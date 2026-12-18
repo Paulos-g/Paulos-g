@@ -1,4 +1,4 @@
-### <h1>Hi I'm Paulos Girmachew. 👋</h1>
+### <h1>Hi there, I am 👋</h1
 <h2>Paulos Girmachew | Full-Stack Developer .</h2>
 
 ## About me 📖
