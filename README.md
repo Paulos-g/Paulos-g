@@ -10,8 +10,7 @@ A Computer Science student and Junior Full-Stack Developer passionate about buil
 - 💡 Always curious, always learning, and passionate about turning ideas into real-world solutions.
 ## 🛠 Skills & Technologies:
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,postgres,mongodb,java)](https://skillicons.dev)
-- ⚡ I love debugging, problem-solving, and experimenting with new tech.
+[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,express,nodejs,postgres,supabase,mongodb,java)](https://skillicons.dev)- ⚡ I love debugging, problem-solving, and experimenting with new tech.
 - ⚙️ Always learning
 
 ## 📊 GitHub Stats
